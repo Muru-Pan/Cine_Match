@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #e50914; /* Netflix Red-ish */
+  --color-secondary: #0071eb;
+  --color-background: #0f1014; /* Very dark slightly bluish grey */
+  --color-surface: #18191c;
+  --color-text: #ffffff;
+  --color-text-muted: #9ca3af;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: 'Inter', sans-serif;
+}
